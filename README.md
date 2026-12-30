@@ -5,15 +5,6 @@
 Personal shell toolkit — a modular Bash function library plus a collection of
 standalone utility scripts for git, GitHub, and macOS system chores.
 
-## Packages
-
-- **`packages/bash/`** — Bash function library. Each `sources/*.bash` file is a
-  module of functions; `generate.sh` concatenates them into
-  `generated/bundle.bash`, a single file you can `source` or install globally.
-- **`packages/shell/`** — standalone executable scripts (`git-sync.sh`,
-  `github-stats.sh`, `system-cleanup.sh`, …), each self-contained with
-  `set -Eeuo pipefail`.
-
 ## Usage
 
 ### Bash bundle
